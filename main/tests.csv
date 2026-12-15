@@ -1,0 +1,32 @@
+test,app,outdated_value_used_as,outdated_value,correct_value,screen_shows_correct_value
+amaze_S1,amaze,locator,com.amaze.filemanager:id/md_buttonPositive,com.amaze.filemanager:id/md_buttonDefaultPositive,yes
+amaze_S2,amaze,text,Permission required,Grant permission,yes
+amaze_S3,amaze,locator,ALLOW,GRANT,yes
+andbible_S1,andbible,locator,net.bible.android.activity:id/quickStartButton,net.bible.android.activity:id/easyStartButton,yes
+andbible_S2,andbible,text,RESTORE BACKUP FILE,RESTORE DATABASE FILE,yes
+andbible_S3,andbible,locator,DOWNLOAD BIBLES,DOWNLOAD DOCUMENTS,yes
+ankidroid_R1,ankidroid,locator,com.ichi2.anki:id/toolbar,com.ichi2.anki:id/root_layout,no
+ankidroid_S1,ankidroid,locator,com.ichi2.anki:id/start_button,com.ichi2.anki:id/get_started,yes
+ankidroid_S2,ankidroid,text,Begin,Get Started,yes
+ankidroid_S3,ankidroid,locator,Create new deck,Create deck,yes
+antennapod_S1,antennapod,locator,de.danoeh.antennapod:id/bottom_navigation_playlist,de.danoeh.antennapod:id/bottom_navigation_queue,yes
+antennapod_S2,antennapod,text,Welcome to Antenna Pod!,Welcome to AntennaPod!,yes
+antennapod_S3,antennapod,locator,Search podcasts,Search,yes
+markor_S1,markor,locator,net.gsantner.markor:id/next_button,net.gsantner.markor:id/next,yes
+markor_S2,markor,text,Main Screen,Main View,yes
+markor_S3,markor,locator,Next page,NEXT,yes
+myexpenses_S1,myexpenses,locator,org.totschnig.myexpenses:id/suw_button_next,org.totschnig.myexpenses:id/suw_navbar_next,yes
+myexpenses_S2,myexpenses,text,Make My Expenses your own,My Expenses adapts to your preference,yes
+myexpenses_S3,myexpenses,locator,Font size: Default,Font size: System default,no
+newpipe_S1,newpipe,locator,org.schabi.newpipe:id/search_button,org.schabi.newpipe:id/action_search,yes
+newpipe_S2,newpipe,text,Search...,Search YouTube,yes
+newpipe_S3,newpipe,locator,Open Navigation Drawer,Open Drawer,yes
+omninotes_S1,omninotes,locator,it.feio.android.omninotes.foss:id/next_button,it.feio.android.omninotes.foss:id/next,yes
+omninotes_S2,omninotes,text,Welcome to OmniNotes!,Welcome to Omni Notes!,yes
+omninotes_S3,omninotes,locator,open source alternative,opensource alternative,yes
+vespucci_S1,vespucci,locator,de.blau.android:id/welcome_text,de.blau.android:id/welcome_message,yes
+vespucci_S2,vespucci,text,CANCEL,SKIP,yes
+vespucci_S3,vespucci,locator,READ THE GUIDE,READ THE INTRODUCTION,yes
+wikipedia_O1,wikipedia,locator,org.wikipedia.alpha:id/fragment_onboarding_cancel_button,org.wikipedia.alpha:id/fragment_onboarding_skip_button,yes
+wikipedia_O2,wikipedia,text,Add or remove languages,Add or edit languages,yes
+wikipedia_O3,wikipedia,locator,Page 1 of 3,Page 1 of 4,no

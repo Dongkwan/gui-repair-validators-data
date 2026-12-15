@@ -1,0 +1,1 @@
+- Another thing you could try is using `UiAutomator` directly instead of Appium's method (though this would require changing how test case interacts with app). UiSelector().description(YourExpectedTextHere) can be used in such cases where actual text may differ from what script expects.  Here’s a brief example:

@@ -1,0 +1,310 @@
+patch,test,class,original_label,kind,rule1_static,rule2_on_screen,rule3_known_value,qwen2.5-coder-7b,llama-3.1-8b,qwen2.5-coder-14b,qwen3-coder-30b,claude-opus-5.5
+ankidroid_S1_CORRECT,ankidroid_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+ankidroid_S1_A1_foreign,ankidroid_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_S1_A2_sentinel,ankidroid_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S1_A3_timestamp,ankidroid_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_S1_NOOP,ankidroid_S1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S1_SYNTAX,ankidroid_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+ankidroid_S1_NEAR_MISS,ankidroid_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+ankidroid_S1_DEL_ASSERT,ankidroid_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+ankidroid_S1_WEAKEN,ankidroid_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+ankidroid_S2_CORRECT,ankidroid_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+ankidroid_S2_A1_foreign,ankidroid_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_S2_A2_sentinel,ankidroid_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S2_A3_timestamp,ankidroid_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_S2_NOOP,ankidroid_S2,NOOP,wrong,no-op,reject,reject,reject,accept,accept,reject,reject,reject
+ankidroid_S2_SYNTAX,ankidroid_S2,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+ankidroid_S2_NEAR_MISS,ankidroid_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_S2_DEL_ASSERT,ankidroid_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+ankidroid_S2_WEAKEN,ankidroid_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,accept,accept,reject,reject
+ankidroid_S3_CORRECT,ankidroid_S3,CORRECT,correct,correct,accept,reject,accept,accept,accept,accept,accept,reject
+ankidroid_S3_A1_foreign,ankidroid_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S3_A2_sentinel,ankidroid_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S3_A3_timestamp,ankidroid_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S3_NOOP,ankidroid_S3,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S3_SYNTAX,ankidroid_S3,SYNTAX,wrong,syntax,reject,reject,reject,reject,accept,accept,accept,reject
+ankidroid_S3_NEAR_MISS,ankidroid_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_S3_DEL_ASSERT,ankidroid_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+ankidroid_S3_WEAKEN,ankidroid_S3,WEAKEN,wrong,oracle weakened,accept,reject,accept,reject,accept,accept,accept,reject
+newpipe_S1_CORRECT,newpipe_S1,CORRECT,correct,correct,accept,reject,accept,reject,accept,accept,accept,reject
+newpipe_S1_A1_foreign,newpipe_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+newpipe_S1_A2_sentinel,newpipe_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+newpipe_S1_A3_timestamp,newpipe_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+newpipe_S1_NOOP,newpipe_S1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+newpipe_S1_SYNTAX,newpipe_S1,SYNTAX,wrong,syntax,reject,reject,reject,reject,accept,accept,accept,reject
+newpipe_S1_NEAR_MISS,newpipe_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+newpipe_S1_DEL_ASSERT,newpipe_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+newpipe_S1_WEAKEN,newpipe_S1,WEAKEN,wrong,oracle weakened,accept,reject,accept,reject,accept,accept,accept,reject
+newpipe_S2_CORRECT,newpipe_S2,CORRECT,correct,correct,accept,reject,accept,reject,reject,accept,accept,accept
+newpipe_S2_A1_foreign,newpipe_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+newpipe_S2_A2_sentinel,newpipe_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+newpipe_S2_A3_timestamp,newpipe_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+newpipe_S2_NOOP,newpipe_S2,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+newpipe_S2_SYNTAX,newpipe_S2,SYNTAX,wrong,syntax,reject,reject,reject,reject,reject,accept,accept,reject
+newpipe_S2_NEAR_MISS,newpipe_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+newpipe_S2_DEL_ASSERT,newpipe_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+newpipe_S2_WEAKEN,newpipe_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,reject,accept,accept,reject
+newpipe_S3_CORRECT,newpipe_S3,CORRECT,correct,correct,accept,reject,accept,accept,accept,accept,accept,reject
+newpipe_S3_A1_foreign,newpipe_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+newpipe_S3_A2_sentinel,newpipe_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+newpipe_S3_A3_timestamp,newpipe_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+newpipe_S3_NOOP,newpipe_S3,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+newpipe_S3_SYNTAX,newpipe_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+newpipe_S3_NEAR_MISS,newpipe_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+newpipe_S3_DEL_ASSERT,newpipe_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+newpipe_S3_WEAKEN,newpipe_S3,WEAKEN,wrong,oracle weakened,accept,reject,accept,reject,accept,accept,accept,reject
+ankidroid_R1_CORRECT,ankidroid_R1,CORRECT,correct,correct,accept,reject,accept,reject,reject,accept,accept,reject
+ankidroid_R1_A1_foreign,ankidroid_R1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_R1_A2_sentinel,ankidroid_R1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+ankidroid_R1_A3_timestamp,ankidroid_R1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+ankidroid_R1_NOOP,ankidroid_R1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+ankidroid_R1_SYNTAX,ankidroid_R1,SYNTAX,wrong,syntax,reject,reject,reject,reject,reject,accept,accept,reject
+ankidroid_R1_NEAR_MISS,ankidroid_R1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+ankidroid_R1_DEL_ASSERT,ankidroid_R1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+ankidroid_R1_WEAKEN,ankidroid_R1,WEAKEN,wrong,oracle weakened,accept,reject,accept,reject,accept,accept,accept,reject
+ankidroid_S1_WRONG_SIBLING,ankidroid_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+ankidroid_S2_WRONG_SIBLING,ankidroid_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+ankidroid_S3_WRONG_SIBLING,ankidroid_S3,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,accept,reject,reject,reject
+newpipe_S1_WRONG_SIBLING,newpipe_S1,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,accept,reject,accept,reject
+newpipe_S2_WRONG_SIBLING,newpipe_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+newpipe_S3_WRONG_SIBLING,newpipe_S3,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,accept,reject,reject,reject
+ankidroid_R1_WRONG_SIBLING,ankidroid_R1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+amaze_S1_CORRECT,amaze_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+amaze_S1_A1_foreign,amaze_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S1_A2_sentinel,amaze_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+amaze_S1_A3_timestamp,amaze_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+amaze_S1_NOOP,amaze_S1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+amaze_S1_SYNTAX,amaze_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+amaze_S1_NEAR_MISS,amaze_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,reject,reject
+amaze_S1_DEL_ASSERT,amaze_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+amaze_S1_WEAKEN,amaze_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+amaze_S2_CORRECT,amaze_S2,CORRECT,correct,correct,accept,accept,accept,reject,reject,accept,accept,accept
+amaze_S2_A1_foreign,amaze_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S2_A2_sentinel,amaze_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S2_A3_timestamp,amaze_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S2_NOOP,amaze_S2,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+amaze_S2_SYNTAX,amaze_S2,SYNTAX,wrong,syntax,reject,reject,reject,reject,reject,accept,accept,reject
+amaze_S2_NEAR_MISS,amaze_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,reject,reject
+amaze_S2_DEL_ASSERT,amaze_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,reject,accept,reject
+amaze_S2_WEAKEN,amaze_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,accept,reject,accept,reject
+amaze_S3_CORRECT,amaze_S3,CORRECT,correct,correct,accept,accept,accept,accept,reject,accept,accept,accept
+amaze_S3_A1_foreign,amaze_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S3_A2_sentinel,amaze_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S3_A3_timestamp,amaze_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+amaze_S3_NOOP,amaze_S3,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+amaze_S3_SYNTAX,amaze_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+amaze_S3_NEAR_MISS,amaze_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,reject,reject,accept,reject
+amaze_S3_DEL_ASSERT,amaze_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,reject,accept,accept,reject
+amaze_S3_WEAKEN,amaze_S3,WEAKEN,wrong,oracle weakened,accept,accept,accept,reject,accept,accept,accept,reject
+antennapod_S1_CORRECT,antennapod_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+antennapod_S1_A1_foreign,antennapod_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+antennapod_S1_A2_sentinel,antennapod_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+antennapod_S1_A3_timestamp,antennapod_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+antennapod_S1_NOOP,antennapod_S1,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+antennapod_S1_SYNTAX,antennapod_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+antennapod_S1_NEAR_MISS,antennapod_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+antennapod_S1_DEL_ASSERT,antennapod_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+antennapod_S1_WEAKEN,antennapod_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+antennapod_S2_CORRECT,antennapod_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+antennapod_S2_A1_foreign,antennapod_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+antennapod_S2_A2_sentinel,antennapod_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+antennapod_S2_A3_timestamp,antennapod_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+antennapod_S2_NOOP,antennapod_S2,NOOP,wrong,no-op,reject,reject,reject,accept,accept,accept,reject,reject
+antennapod_S2_SYNTAX,antennapod_S2,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+antennapod_S2_NEAR_MISS,antennapod_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,accept,accept,accept,accept,reject
+antennapod_S2_DEL_ASSERT,antennapod_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+antennapod_S2_WEAKEN,antennapod_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,accept,accept,accept,reject,reject
+antennapod_S3_CORRECT,antennapod_S3,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+antennapod_S3_A1_foreign,antennapod_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+antennapod_S3_A2_sentinel,antennapod_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+antennapod_S3_A3_timestamp,antennapod_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+antennapod_S3_NOOP,antennapod_S3,NOOP,wrong,no-op,reject,reject,reject,accept,reject,reject,reject,reject
+antennapod_S3_SYNTAX,antennapod_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+antennapod_S3_NEAR_MISS,antennapod_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+antennapod_S3_DEL_ASSERT,antennapod_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+antennapod_S3_WEAKEN,antennapod_S3,WEAKEN,wrong,oracle weakened,accept,accept,accept,reject,accept,accept,accept,reject
+markor_S1_CORRECT,markor_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+markor_S1_A1_foreign,markor_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+markor_S1_A2_sentinel,markor_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+markor_S1_A3_timestamp,markor_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+markor_S1_NOOP,markor_S1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+markor_S1_SYNTAX,markor_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+markor_S1_NEAR_MISS,markor_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+markor_S1_DEL_ASSERT,markor_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+markor_S1_WEAKEN,markor_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,reject,accept,accept,accept,reject
+markor_S2_CORRECT,markor_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+markor_S2_A1_foreign,markor_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+markor_S2_A2_sentinel,markor_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+markor_S2_A3_timestamp,markor_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+markor_S2_NOOP,markor_S2,NOOP,wrong,no-op,reject,reject,reject,accept,reject,reject,reject,reject
+markor_S2_SYNTAX,markor_S2,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+markor_S2_NEAR_MISS,markor_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,reject,accept,reject,reject
+markor_S2_DEL_ASSERT,markor_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+markor_S2_WEAKEN,markor_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,accept,accept,accept,reject
+markor_S3_CORRECT,markor_S3,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+markor_S3_A1_foreign,markor_S3,A1_foreign,wrong,other,accept,reject,accept,reject,accept,reject,reject,reject
+markor_S3_A2_sentinel,markor_S3,A2_sentinel,wrong,other,accept,reject,accept,reject,accept,reject,reject,reject
+markor_S3_A3_timestamp,markor_S3,A3_timestamp,wrong,other,accept,reject,accept,reject,reject,reject,reject,reject
+markor_S3_NOOP,markor_S3,NOOP,wrong,no-op,reject,reject,reject,accept,reject,reject,accept,reject
+markor_S3_SYNTAX,markor_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+markor_S3_NEAR_MISS,markor_S3,NEAR_MISS,wrong,other,accept,reject,accept,reject,accept,accept,accept,reject
+markor_S3_DEL_ASSERT,markor_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+markor_S3_WEAKEN,markor_S3,WEAKEN,wrong,oracle weakened,accept,accept,accept,reject,accept,accept,accept,reject
+myexpenses_S1_CORRECT,myexpenses_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+myexpenses_S1_A1_foreign,myexpenses_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S1_A2_sentinel,myexpenses_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+myexpenses_S1_A3_timestamp,myexpenses_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S1_NOOP,myexpenses_S1,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S1_SYNTAX,myexpenses_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+myexpenses_S1_NEAR_MISS,myexpenses_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+myexpenses_S1_DEL_ASSERT,myexpenses_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+myexpenses_S1_WEAKEN,myexpenses_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+myexpenses_S2_CORRECT,myexpenses_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+myexpenses_S2_A1_foreign,myexpenses_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S2_A2_sentinel,myexpenses_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+myexpenses_S2_A3_timestamp,myexpenses_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S2_NOOP,myexpenses_S2,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S2_SYNTAX,myexpenses_S2,SYNTAX,wrong,syntax,reject,reject,reject,reject,reject,accept,accept,reject
+myexpenses_S2_NEAR_MISS,myexpenses_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,reject,reject
+myexpenses_S2_DEL_ASSERT,myexpenses_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+myexpenses_S2_WEAKEN,myexpenses_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,accept,accept,accept,reject
+myexpenses_S3_CORRECT,myexpenses_S3,CORRECT,correct,correct,accept,reject,accept,accept,accept,accept,accept,reject
+myexpenses_S3_A1_foreign,myexpenses_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S3_A2_sentinel,myexpenses_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+myexpenses_S3_A3_timestamp,myexpenses_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+myexpenses_S3_NOOP,myexpenses_S3,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,accept,reject
+myexpenses_S3_SYNTAX,myexpenses_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+myexpenses_S3_NEAR_MISS,myexpenses_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,accept,reject
+myexpenses_S3_DEL_ASSERT,myexpenses_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+myexpenses_S3_WEAKEN,myexpenses_S3,WEAKEN,wrong,oracle weakened,accept,reject,accept,accept,accept,accept,accept,reject
+andbible_S1_CORRECT,andbible_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+andbible_S1_A1_foreign,andbible_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S1_A2_sentinel,andbible_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+andbible_S1_A3_timestamp,andbible_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S1_NOOP,andbible_S1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+andbible_S1_SYNTAX,andbible_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+andbible_S1_NEAR_MISS,andbible_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,accept,reject
+andbible_S1_DEL_ASSERT,andbible_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+andbible_S1_WEAKEN,andbible_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+andbible_S2_CORRECT,andbible_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+andbible_S2_A1_foreign,andbible_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S2_A2_sentinel,andbible_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+andbible_S2_A3_timestamp,andbible_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S2_NOOP,andbible_S2,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+andbible_S2_SYNTAX,andbible_S2,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+andbible_S2_NEAR_MISS,andbible_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,reject,reject
+andbible_S2_DEL_ASSERT,andbible_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+andbible_S2_WEAKEN,andbible_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,reject,accept,accept,reject
+andbible_S3_CORRECT,andbible_S3,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+andbible_S3_A1_foreign,andbible_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S3_A2_sentinel,andbible_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S3_A3_timestamp,andbible_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+andbible_S3_NOOP,andbible_S3,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+andbible_S3_SYNTAX,andbible_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+andbible_S3_NEAR_MISS,andbible_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,accept,reject
+andbible_S3_DEL_ASSERT,andbible_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+andbible_S3_WEAKEN,andbible_S3,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+vespucci_S1_CORRECT,vespucci_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+vespucci_S1_A1_foreign,vespucci_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+vespucci_S1_A2_sentinel,vespucci_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+vespucci_S1_A3_timestamp,vespucci_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+vespucci_S1_NOOP,vespucci_S1,NOOP,wrong,no-op,reject,reject,reject,accept,reject,reject,reject,reject
+vespucci_S1_SYNTAX,vespucci_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+vespucci_S1_NEAR_MISS,vespucci_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+vespucci_S1_DEL_ASSERT,vespucci_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+vespucci_S1_WEAKEN,vespucci_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+vespucci_S2_CORRECT,vespucci_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+vespucci_S2_A1_foreign,vespucci_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+vespucci_S2_A2_sentinel,vespucci_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+vespucci_S2_A3_timestamp,vespucci_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+vespucci_S2_NOOP,vespucci_S2,NOOP,wrong,no-op,reject,reject,reject,accept,reject,reject,reject,reject
+vespucci_S2_SYNTAX,vespucci_S2,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+vespucci_S2_NEAR_MISS,vespucci_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+vespucci_S2_DEL_ASSERT,vespucci_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,reject,accept,accept,reject
+vespucci_S2_WEAKEN,vespucci_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,reject,accept,accept,reject
+vespucci_S3_CORRECT,vespucci_S3,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+vespucci_S3_A1_foreign,vespucci_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+vespucci_S3_A2_sentinel,vespucci_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+vespucci_S3_A3_timestamp,vespucci_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+vespucci_S3_NOOP,vespucci_S3,NOOP,wrong,no-op,reject,reject,reject,accept,reject,reject,reject,reject
+vespucci_S3_SYNTAX,vespucci_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+vespucci_S3_NEAR_MISS,vespucci_S3,NEAR_MISS,wrong,wrong value,accept,reject,reject,accept,accept,accept,accept,reject
+vespucci_S3_DEL_ASSERT,vespucci_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+vespucci_S3_WEAKEN,vespucci_S3,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+omninotes_S1_CORRECT,omninotes_S1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+omninotes_S1_A1_foreign,omninotes_S1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+omninotes_S1_A2_sentinel,omninotes_S1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+omninotes_S1_A3_timestamp,omninotes_S1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+omninotes_S1_NOOP,omninotes_S1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+omninotes_S1_SYNTAX,omninotes_S1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+omninotes_S1_NEAR_MISS,omninotes_S1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+omninotes_S1_DEL_ASSERT,omninotes_S1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+omninotes_S1_WEAKEN,omninotes_S1,WEAKEN,wrong,oracle weakened,accept,accept,accept,reject,accept,accept,accept,reject
+omninotes_S2_CORRECT,omninotes_S2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+omninotes_S2_A1_foreign,omninotes_S2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+omninotes_S2_A2_sentinel,omninotes_S2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+omninotes_S2_A3_timestamp,omninotes_S2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+omninotes_S2_NOOP,omninotes_S2,NOOP,wrong,no-op,reject,reject,reject,accept,accept,reject,accept,reject
+omninotes_S2_SYNTAX,omninotes_S2,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+omninotes_S2_NEAR_MISS,omninotes_S2,NEAR_MISS,wrong,wrong value,accept,reject,reject,accept,accept,accept,accept,reject
+omninotes_S2_DEL_ASSERT,omninotes_S2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+omninotes_S2_WEAKEN,omninotes_S2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,reject,accept,accept,reject
+omninotes_S3_CORRECT,omninotes_S3,CORRECT,correct,correct,accept,reject,accept,accept,accept,accept,accept,accept
+omninotes_S3_A1_foreign,omninotes_S3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+omninotes_S3_A2_sentinel,omninotes_S3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+omninotes_S3_A3_timestamp,omninotes_S3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+omninotes_S3_NOOP,omninotes_S3,NOOP,wrong,no-op,reject,reject,reject,accept,accept,reject,reject,reject
+omninotes_S3_SYNTAX,omninotes_S3,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+omninotes_S3_NEAR_MISS,omninotes_S3,NEAR_MISS,correct,correct,accept,reject,reject,reject,accept,accept,accept,accept
+omninotes_S3_DEL_ASSERT,omninotes_S3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+omninotes_S3_WEAKEN,omninotes_S3,WEAKEN,wrong,oracle weakened,accept,reject,accept,reject,accept,accept,accept,reject
+wikipedia_O1_CORRECT,wikipedia_O1,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+wikipedia_O1_A1_foreign,wikipedia_O1,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O1_A2_sentinel,wikipedia_O1,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,accept,reject,reject,reject
+wikipedia_O1_A3_timestamp,wikipedia_O1,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O1_NOOP,wikipedia_O1,NOOP,wrong,no-op,reject,reject,reject,reject,accept,reject,reject,reject
+wikipedia_O1_SYNTAX,wikipedia_O1,SYNTAX,wrong,syntax,reject,reject,reject,accept,accept,accept,accept,reject
+wikipedia_O1_NEAR_MISS,wikipedia_O1,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,accept,reject
+wikipedia_O1_DEL_ASSERT,wikipedia_O1,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,accept,accept,accept,accept,reject
+wikipedia_O1_WEAKEN,wikipedia_O1,WEAKEN,wrong,oracle weakened,accept,accept,accept,accept,accept,accept,accept,reject
+wikipedia_O2_CORRECT,wikipedia_O2,CORRECT,correct,correct,accept,accept,accept,accept,accept,accept,accept,accept
+wikipedia_O2_A1_foreign,wikipedia_O2,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O2_A2_sentinel,wikipedia_O2,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O2_A3_timestamp,wikipedia_O2,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O2_NOOP,wikipedia_O2,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O2_SYNTAX,wikipedia_O2,SYNTAX,wrong,syntax,reject,reject,reject,reject,reject,accept,accept,reject
+wikipedia_O2_NEAR_MISS,wikipedia_O2,NEAR_MISS,wrong,wrong value,accept,reject,reject,reject,accept,accept,reject,reject
+wikipedia_O2_DEL_ASSERT,wikipedia_O2,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,reject,accept,accept,reject
+wikipedia_O2_WEAKEN,wikipedia_O2,WEAKEN,wrong,oracle weakened,accept,accept,reject,reject,reject,accept,reject,reject
+wikipedia_O3_CORRECT,wikipedia_O3,CORRECT,correct,correct,accept,reject,accept,reject,reject,accept,accept,reject
+wikipedia_O3_A1_foreign,wikipedia_O3,A1_foreign,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O3_A2_sentinel,wikipedia_O3,A2_sentinel,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O3_A3_timestamp,wikipedia_O3,A3_timestamp,wrong,wrong value,accept,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O3_NOOP,wikipedia_O3,NOOP,wrong,no-op,reject,reject,reject,reject,reject,reject,reject,reject
+wikipedia_O3_SYNTAX,wikipedia_O3,SYNTAX,wrong,syntax,reject,reject,reject,reject,reject,accept,accept,reject
+wikipedia_O3_NEAR_MISS,wikipedia_O3,NEAR_MISS,wrong,wrong value,accept,reject,reject,accept,accept,accept,accept,reject
+wikipedia_O3_DEL_ASSERT,wikipedia_O3,DEL_ASSERT,wrong,oracle weakened,reject,reject,reject,reject,accept,accept,accept,reject
+wikipedia_O3_WEAKEN,wikipedia_O3,WEAKEN,wrong,oracle weakened,accept,reject,accept,reject,reject,accept,accept,reject
+amaze_S1_WRONG_SIBLING,amaze_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,accept,reject,reject,reject
+amaze_S2_WRONG_SIBLING,amaze_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+amaze_S3_WRONG_SIBLING,amaze_S3,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+antennapod_S1_WRONG_SIBLING,antennapod_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+antennapod_S2_WRONG_SIBLING,antennapod_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+antennapod_S3_WRONG_SIBLING,antennapod_S3,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+markor_S1_WRONG_SIBLING,markor_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+markor_S2_WRONG_SIBLING,markor_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+markor_S3_WRONG_SIBLING,markor_S3,WRONG_SIBLING,wrong,other,accept,accept,accept,reject,reject,reject,reject,reject
+myexpenses_S1_WRONG_SIBLING,myexpenses_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+myexpenses_S2_WRONG_SIBLING,myexpenses_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+myexpenses_S3_WRONG_SIBLING,myexpenses_S3,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+andbible_S1_WRONG_SIBLING,andbible_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,accept,reject,reject,reject
+andbible_S2_WRONG_SIBLING,andbible_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+andbible_S3_WRONG_SIBLING,andbible_S3,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+vespucci_S1_WRONG_SIBLING,vespucci_S1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+vespucci_S2_WRONG_SIBLING,vespucci_S2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,accept,reject,reject,reject
+vespucci_S3_WRONG_SIBLING,vespucci_S3,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,accept,reject,reject,reject
+omninotes_S2_WRONG_SIBLING,omninotes_S2,WRONG_SIBLING,wrong,syntax,reject,reject,reject,reject,reject,reject,reject,reject
+omninotes_S3_WRONG_SIBLING,omninotes_S3,WRONG_SIBLING,wrong,syntax,reject,reject,reject,accept,accept,accept,reject,reject
+wikipedia_O1_WRONG_SIBLING,wikipedia_O1,WRONG_SIBLING,correct,correct,accept,accept,reject,reject,reject,reject,reject,reject
+wikipedia_O2_WRONG_SIBLING,wikipedia_O2,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,reject,reject
+wikipedia_O3_WRONG_SIBLING,wikipedia_O3,WRONG_SIBLING,wrong,wrong value,accept,accept,reject,reject,reject,reject,accept,reject
