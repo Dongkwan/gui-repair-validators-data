@@ -43,7 +43,7 @@ Repair code is stored as `repairs/<test>/<hash>.py`; the repair id is `<test>|<h
 | `original_label_kind` | Type of wrong repair used in Table 3 (`wrong value`, `oracle weakened`, `no-op`, `syntax`, `other`) |
 | `same_code_as_reference` | For passing repairs: `yes` if the code equals the test with the correct value apart from formatting, comments and imports (not reviewed) |
 | `author_blind`, `author_final` | Author's verdict without seeing any other verdict, and after re-reading disagreements (see below) |
-| `claude_review` | Independent verdict of an AI assistant (Claude) on the same repairs, main study only, used for the agreement in Sec. 3.3 |
+| `claude_review` | Verdict of Claude Opus 5.5 on the same repairs, main study only, used as the agreement check in Sec. 3.3. It is the same model as the commercial validator, so it is not independent evidence; the stricter label is the author's |
 | `stricter_label` | `original_label`, except that a passing repair judged `B` by the author is wrong |
 | `with_value:<validator>` | Decision when the failure report contains the value the app shows (main setting) |
 | `without_value:<validator>` | Decision when the report says only that the element was not found |
