@@ -1,0 +1,19 @@
+frozen 2026-12-06T07:23:53+09:00
+0536d18485cca40a33532dcecc20d7c96cdd0d40eb31a1083d7fb66d480a35b2 *experiment_logs/study_e/PROTOCOL.md
+582e0fdd4af5f67c57cbbb88d1e9ebf5772fe43f2c47b33b6c481c9a6f78857b *poc/gates.py
+ce630b83cdf4cf450a0fe86d66e3b2d9d5c1edd3136204a0dd7a18dbf8cf4edb *analysis/study_e1.py
+A1 appended 2026-12-06T07:25:32+09:00
+f1a37df519257d5a5e530dcb05bd5bb72675a2aefd693d0c0fb4947c4b2a9c2c *experiment_logs/study_e/PROTOCOL.md
+ea69568955ddf19e9c95ca903dce6ba5228759491ae22dc02a44bfce0fe20269 *analysis/study_e_snap.py
+A2 appended 2026-12-06T07:26:18+09:00
+a73ab14e7a9485170278c2da1adaa2d330507410dc2d28b1bf5610f4d37bbb25 *experiment_logs/study_e/PROTOCOL.md
+ddd47fca199a8e54c494b12cc0d568a9a879f78d19139673940f8ed89b159116 *analysis/study_e1.py
+0fcf24913638638c480ffb293fdc4aee158577b5369daf8b2185c6dbcdc310d4 *analysis/study_e2.py
+3d382fa3cb37ce335bc4225ada2e2cb330168e550202c3ed3602d34a20bf1c72 *run_study_e.sh
+A3 appended 2026-12-06T09:47:58+09:00
+3e75b8f49110f53f3f1657f552d74421fe93fbdd5ecf7b6aa64a619a049c046c *experiment_logs/study_e/PROTOCOL.md
+A4 appended 2026-12-06T13:18:32+09:00
+5fe2730df22f03da323214b557d375be29afe5cf3f1a9a9c18581d60f3b6c5c9 *experiment_logs/study_e/PROTOCOL.md
+db2f846b7417f78d51ddd1bb9ceff0d4c1866315fbd6d1ad2b014602a4bd4f4c *experiment_logs/study_e/e2_truth_overrides.json
+A4 score change 2026-12-06T13:18:41+09:00
+bed50e2efd348b082e585a37c61aeb1b7ab469b61d42da5a52b1ee686f79dc8d *analysis/study_e2.py
