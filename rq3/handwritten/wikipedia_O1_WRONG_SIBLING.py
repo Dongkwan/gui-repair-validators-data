@@ -1,0 +1,6 @@
+import pytest
+from appium.webdriver.common.appiumby import AppiumBy
+
+def test_o1_onboarding_Skip_button(driver):
+    el = driver.find_element(AppiumBy.ID, 'org.wikipedia.alpha:id/addLanguageButton')
+    assert el.is_displayed()
