@@ -1,0 +1,21 @@
+test,app,outdated_value_used_as,outdated_value,correct_value
+andbible_H1,andbible,text,LOAD DOCUMENT FROM A FILE,LOAD DOCUMENTS FROM FILES
+andbible_H3,andbible,locator,net.bible.android.activity:id/splash_bottom_text,net.bible.android.activity:id/versionText
+antennapod_H1,antennapod,locator,You are not subscribed to any podcasts yet. Open the side menu to add a podcast.,You are not subscribed to any podcasts yet. Open the menu to add a podcast.
+myexpenses_H1,myexpenses,locator,org.totschnig.myexpenses:id/theme,org.totschnig.myexpenses:id/themeSpinner
+myexpenses_H2,myexpenses,text,My Expenses adapts to your preference:,My Expenses adapts to your preference
+myexpenses_H3,myexpenses,locator,Increase font size,Font size
+omninotes_H1,omninotes,text,"Thanks for using Omni Notes 
+
+ The opensource alternative 
+ for productivity and 
+ leisure note-taking 
+
+ Press ""Proceed"" to end tour 
+ and start inserting your first note!","Thanks for using Omni Notes 
+The opensource alternative for productivity and leisure note-taking!"
+wikipedia_H1,wikipedia,text,We’ve found the following on your device:,We've found the following on your device:
+wikipedia_H2,wikipedia,locator,org.wikipedia.alpha:id/addLangContainer,org.wikipedia.alpha:id/addLanguageButton
+wikipedia_H3,wikipedia,text,"The Free Encyclopedia
+…in nearly 300 languages","The Free Encyclopedia
+…in over 300 languages"
